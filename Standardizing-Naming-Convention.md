@@ -4,7 +4,14 @@ This tool uses an open concept, drawing upon the idea that the inspirational nam
 
 This technique was conceived while working on a project and having to read 7 different documents which was maintained by 7 different individuals. The team members didn't have the time to group together and the project manager didn't prioritize naming convention standardization. After getting frustrated over all the different naming used both in English and Malay language. A predecessor to this tool in its very early form was created to scrape the 7 documents specifically so each time these documents get updated, their naming terms will be translated to a standardized naming. In was surprising to find out that less than 200 tokens exists. Subsequent introduction of new name elements were easily dealt with.
 
-**The steps (docx):**
+In summary, the steps can be categories into:
+1. **Scrape the document**: Get the raw data from the document.
+2. **Token Discovery**: Establish the tokenization rule and store the tokens into a mapping table.
+3. **Token Standardization**: Edit the mapping table to enforce the naming standardization.
+4. **Token Discovery**: Mapping table with the populated naming standards will be applied on the document.
+
+# **The steps (docx):**
+## Scrape the document
 1. Go to "Document" on the menu.
 2. Select a document.
 ![select document](https://user-images.githubusercontent.com/7022124/128820823-c1bfc0c6-b40d-4d47-87e5-5f7db54b91d7.png)
@@ -23,3 +30,11 @@ The system will automatically list out all structure/layout/table that shares th
 8. To visualize the collected data, click on "Visualize".
 ![Entity Relationship](https://user-images.githubusercontent.com/7022124/128826647-f97a7fe6-2f36-4be9-9562-cf6fbced6222.png)
 ![Element Relationship](https://user-images.githubusercontent.com/7022124/128825017-c4647b43-eede-44fa-ad1d-4a34a41d1f15.png)
+
+## Token Discovery
+1. Select the dictionary language to work with.
+![Select dictionary](https://user-images.githubusercontent.com/7022124/128825860-4c8d8266-74e5-4fa1-bf42-d75fd7e58a2c.png)
+2. Click on "Load Dictionary List"
+3. Select the documents to work with placing a tick on the "Select" column.
+![Select document](https://user-images.githubusercontent.com/7022124/128827183-ada71727-722f-4a7d-942a-56be7ffccc8f.png)
+
