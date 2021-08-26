@@ -21,8 +21,8 @@ In summary, the steps can be categories into:
 5. Click on the "Scrape the selected document" to start the scraping.
 6. Records with the following fields will appear:
 * No: This is a running sequence number generated for each row read from the the document.
-* Field Name: The entire row from the document will fit in this column.
-* Status: You need to decide if the data will be used as part of the structure/layout/table. Put a tick if you want it, leave it as a cross if you don't.
+* Field Name: The entire row from the document will fit into this column.
+* Status: Decide if the data will be used as part of the structure/layout/table. Put a tick if is otherwise leave it as a cross.
 * Group: The name of the structure/layout/table that this field should be a part of.
 The system will automatically list out all structure/layout/table that shares the same fieldname if you have save before. In order to remove a field from the group, you need to edit all records in that document before saving.
 ![Document records](https://user-images.githubusercontent.com/7022124/128821279-4c576a75-0829-49a9-a1ee-2bcebd3dcee7.png)
