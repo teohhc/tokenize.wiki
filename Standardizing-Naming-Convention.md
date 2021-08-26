@@ -19,7 +19,7 @@ In summary, the steps can be categories into:
 ![select dictionary](https://user-images.githubusercontent.com/7022124/128821152-c12bf676-3177-4a93-8260-c3b50af97774.png)
 4. Optionally if there was a older version document which was scraped before, that can be selected to apply the same settings if everything matches. This can be applied across other result sets as well and not just on the older document version.
 5. Click on the "Scrape the selected document" to start the scraping.
-6. The following records will appear:
+6. Records with the following fields will appear:
 * No: This is a running sequence number generated for each row read from the the document.
 * Field Name: The entire row from the document will fit in this column.
 * Status: You need to decide if the data will be used as part of the structure/layout/table. Put a tick if you want it, leave it as a cross if you don't.
