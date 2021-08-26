@@ -13,6 +13,7 @@ In summary, the steps can be categories into:
 # **The steps (docx):**
 ## Document
 1. Go to "Document" on the menu.
+
 2. Select a document.
 
 ![select document](https://user-images.githubusercontent.com/7022124/128820823-c1bfc0c6-b40d-4d47-87e5-5f7db54b91d7.png)
@@ -22,7 +23,9 @@ In summary, the steps can be categories into:
 ![select dictionary](https://user-images.githubusercontent.com/7022124/128821152-c12bf676-3177-4a93-8260-c3b50af97774.png)
 
 4. Optionally if there was a older version document which was scraped before, that can be selected to apply the same settings if everything matches. This can be applied across other result sets as well and not just on the older document version.
+
 5. Click on the "Scrape the selected document" to start the scraping.
+
 6. Records with the following fields will appear:
 * No: This is a running sequence number generated for each row read from the the document.
 * Field Name: The entire row from the document will fit into this column.
@@ -33,6 +36,7 @@ The system will automatically list out all structure/layout/table that shares th
 ![Document records](https://user-images.githubusercontent.com/7022124/128821279-4c576a75-0829-49a9-a1ee-2bcebd3dcee7.png)
 
 7. Click on "Save"
+
 8. To visualize the collected data, click on "Visualize".
 
 ![Entity Relationship](https://user-images.githubusercontent.com/7022124/128826647-f97a7fe6-2f36-4be9-9562-cf6fbced6222.png)
@@ -54,6 +58,7 @@ The system will automatically list out all structure/layout/table that shares th
 ![Create flow](https://user-images.githubusercontent.com/7022124/130884641-50a91177-b67c-4be9-bda9-6a1a6351e71f.png)
 
 5. Create a task from a flow or sequence of flows.
+
 ![Create task](https://user-images.githubusercontent.com/7022124/130884683-da517706-c33a-462d-b8bc-9c2083a5ac29.png)
 
 6. Click on "Apply Task".
