@@ -37,4 +37,25 @@ The system will automatically list out all structure/layout/table that shares th
 2. Click on "Load Dictionary List"
 3. Select the documents to work with placing a tick on the "Select" column.
 ![Select document](https://user-images.githubusercontent.com/7022124/130884437-219decc8-37b3-4dcd-ac07-3b7885ddfadc.png)
+4. Create the flow of rules.
+![Create flow](https://user-images.githubusercontent.com/7022124/130884641-50a91177-b67c-4be9-bda9-6a1a6351e71f.png)
+5. Create a task from a flow or sequence of flows.
+![Create task](https://user-images.githubusercontent.com/7022124/130884683-da517706-c33a-462d-b8bc-9c2083a5ac29.png)
+6. Click on "Apply Task".
+![Element relationship](https://user-images.githubusercontent.com/7022124/130884892-d1632c4a-8672-46a4-9178-57a9485bb149.png)
+![Data Transformation](https://user-images.githubusercontent.com/7022124/130884931-44cc7760-fab2-407c-bd46-86937466a00c.png)
+
+## Token Standardization
+1. Select the dictionary language to work with.
+![select language](https://user-images.githubusercontent.com/7022124/130885799-a047ddfb-9630-47b8-9f8a-77444c77a46d.png)
+2. Edit the map to enforce the naming standards.
+![Token map](https://user-images.githubusercontent.com/7022124/130885732-edf25a14-b793-441b-b128-b09e729fd925.png)
+3. Click on "Save" once completed.
+
+## Token Discovery
+Repeat this step and the standardization map will be applied
+
+
+
+
 
