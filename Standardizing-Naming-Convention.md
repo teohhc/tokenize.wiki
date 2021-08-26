@@ -33,8 +33,8 @@ The system will automatically list out all structure/layout/table that shares th
 
 ## Token Discovery
 1. Select the dictionary language to work with.
-![Select dictionary](https://user-images.githubusercontent.com/7022124/128825860-4c8d8266-74e5-4fa1-bf42-d75fd7e58a2c.png)
+![Select dictionary](https://user-images.githubusercontent.com/7022124/130884374-573a6d32-7aab-40e3-a65b-49c056dc51c3.png)
 2. Click on "Load Dictionary List"
 3. Select the documents to work with placing a tick on the "Select" column.
-![Select document](https://user-images.githubusercontent.com/7022124/128827183-ada71727-722f-4a7d-942a-56be7ffccc8f.png)
+![Select document](https://user-images.githubusercontent.com/7022124/130884437-219decc8-37b3-4dcd-ac07-3b7885ddfadc.png)
 
