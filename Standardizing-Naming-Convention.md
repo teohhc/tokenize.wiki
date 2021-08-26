@@ -35,7 +35,7 @@ The system will automatically list out all structure/layout/table that shares th
 1. Select the dictionary language to work with.
 ![Select dictionary](https://user-images.githubusercontent.com/7022124/130884374-573a6d32-7aab-40e3-a65b-49c056dc51c3.png)
 2. Click on "Load Dictionary List"
-3. Select the documents to work with placing a tick on the "Select" column.
+3. Select the documents to work by placing a tick on the "Select" column.
 ![Select document](https://user-images.githubusercontent.com/7022124/130884437-219decc8-37b3-4dcd-ac07-3b7885ddfadc.png)
 4. Create the flow of rules.
 ![Create flow](https://user-images.githubusercontent.com/7022124/130884641-50a91177-b67c-4be9-bda9-6a1a6351e71f.png)
